@@ -1,0 +1,190 @@
+/* ===== Global ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ===== Header ===== */
+.header {
+    width: 100%;
+    background: #ffffff;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.header h1 {
+    color: #667eea;
+    font-size: 22px;
+}
+
+.top-controls {
+    display: flex;
+    gap: 10px;
+}
+
+select, .top-controls button {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+}
+
+/* ===== Progress Bar ===== */
+.progress {
+    width: 100%;
+    height: 6px;
+    background: #e5e7eb;
+}
+
+#progressBar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    transition: width 0.4s ease;
+}
+
+/* ===== Quiz Box ===== */
+.quiz-box {
+    background: #ffffff;
+    width: 350px;
+    max-width: 92%;
+    padding: 25px;
+    margin-top: 40px;
+    border-radius: 14px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    text-align: center;
+    animation: fadeIn 0.6s ease;
+}
+
+.quiz-box h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* ===== Timer ===== */
+.timer {
+    color: #ff4757;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* ===== Options ===== */
+.option {
+    width: 100%;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background: #f1f5f9;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.option:hover {
+    background: #e0e7ff;
+}
+
+/* ===== Buttons ===== */
+.next-btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.next-btn:hover {
+    background: #5a67d8;
+}
+
+/* ===== Result ===== */
+#result {
+    margin-top: 20px;
+}
+
+#result h2 {
+    color: #10b981;
+}
+
+/* ===== Footer ===== */
+.footer {
+    margin-top: auto;
+    width: 100%;
+    text-align: center;
+    background: #ffffff;
+    padding: 10px;
+    font-size: 13px;
+    color: #555;
+    box-shadow: 0 -4px 12px rgba(0,0,0,0.1);
+}
+
+/* ===== Utilities ===== */
+.hidden {
+    display: none;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Dark Mode ===== */
+body.dark {
+    background: linear-gradient(135deg, #0f172a, #020617);
+}
+
+body.dark .header,
+body.dark .quiz-box,
+body.dark .footer {
+    background: #020617;
+    color: #e5e7eb;
+}
+
+body.dark .option {
+    background: #1e293b;
+    color: #e5e7eb;
+}
+
+body.dark .option:hover {
+    background: #334155;
+}
+
+body.dark .next-btn {
+    background: #22c55e;
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 480px) {
+    .header h1 {
+        font-size: 18px;
+    }
+
+    .quiz-box {
+        padding: 20px;
+        margin-top: 20px;
+    }
+}

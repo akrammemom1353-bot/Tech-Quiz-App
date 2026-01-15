@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>API Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body class="light">
+
+<header class="header">
+    <h1>💻 Tech Quiz App</h1>
+
+    <div class="top-controls">
+        <select id="category">
+            <option value="18">Computer Science</option>
+            <option value="9">General Knowledge</option>
+        </select>
+
+        <button onclick="toggleTheme()">🌙</button>
+    </div>
+</header>
+
+<div class="progress">
+    <div id="progressBar"></div>
+</div>
+
+<main>
+
+    <!-- START SCREEN -->
+    <div class="quiz-box" id="startScreen">
+        <h2>Welcome to Tech Quiz 🚀</h2>
+        <p>Select category and start the quiz</p>
+
+        <p>Best Score: <strong><span id="best">0</span>%</strong></p>
+
+        <button class="next-btn" onclick="startQuiz()">Start Quiz</button>
+    </div>
+
+    <!-- QUIZ SCREEN -->
+    <div class="quiz-box hidden" id="quizScreen">
+
+        <!-- Question Counter -->
+        <p id="counter">Question 1 / 5</p>
+
+        <h2 id="question">Loading...</h2>
+
+        <p class="timer">⏱ Time: <span id="time">10</span>s</p>
+
+        <div id="options">
+            <button class="option" onclick="checkAnswer(this)"></button>
+            <button class="option" onclick="checkAnswer(this)"></button>
+            <button class="option" onclick="checkAnswer(this)"></button>
+            <button class="option" onclick="checkAnswer(this)"></button>
+        </div>
+
+        <p>Score: <span id="score">0</span></p>
+        <button class="next-btn" onclick="nextQuestion()">Next</button>
+
+        <!-- RESULT -->
+        <div id="result" class="hidden">
+            <h2>Quiz Completed 🎉</h2>
+            <p>Score: <span id="finalScore"></span></p>
+            <p>Percentage: <span id="percentage"></span>%</p>
+            <p>Best Score: <span id="bestResult"></span>%</p>
+
+            <button class="next-btn" onclick="startQuiz()">Restart</button>
+        </div>
+
+    </div>
+</main>
+
+<footer class="footer">
+    <p>© 2026 Tech Quiz App | Akram Memon</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
